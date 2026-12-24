@@ -2,10 +2,13 @@
 
 > 运行在 **Waveshare ESP32-S3-Touch-LCD-4B**（480×480 RGB 屏）上的指针时钟。表盘上的数字会在掉落后变成 Box2D 刚体，并随设备倾斜、倒转和摇动产生相应的物理效果。
 
-![v2.6 孟菲斯配色预览](docs/v2.6_preview.png)
+<img width="1492" height="917" alt="image" src="https://github.com/user-attachments/assets/1182c921-66e1-413e-9a7d-be0f8b77c1bb" />
 
-*预览图由 `digits_assets.h` 中的数字点阵、坐标和 RGB565 颜色在电脑上合成，不含指针。*
+图 1 时钟效果预览图
 
+<img width="2521" height="421" alt="image" src="https://github.com/user-attachments/assets/4eab8d59-1734-4c5f-92d0-8b29a6a7909c" />
+
+图 2 数字掉落后碰撞效果图
 ## 目录
 
 - [项目概述](#项目概述)
